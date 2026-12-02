@@ -1,0 +1,18 @@
+# PHPStan configuration.
+# The first time, generate the baseline (list of pre-existing warnings) with:
+#   vendor/bin/phpstan analyse --generate-baseline
+# then uncomment the "includes" block below. CI then only fails on NEW
+# issues, and the baseline can be whittled down gradually.
+
+includes:
+    - phpstan-baseline.neon
+
+parameters:
+    level: 5
+    paths:
+        - src
+    # ImportCommand.php references OJS's APP\.../PKP\... classes, which only
+    # exist inside a real OJS install. This repo has no bundled OJS copy to
+    # scan, so those references show up as unknown-class errors; the
+    # baseline swallows them until a real install is available to analyze
+    # against.

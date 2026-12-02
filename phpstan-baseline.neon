@@ -1,0 +1,559 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Method ScieloScrapping\\Command\\Application\:\:doRun\(\) should return int but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: src/Command/Application.php
+
+		-
+			message: '#^Access to an undefined property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$logger\.$#'
+			identifier: property.notFound
+			count: 4
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Access to constant ASSOC_TYPE_REPRESENTATION on an unknown class APP\\core\\Application\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Access to constant ASSOC_TYPE_SUBMISSION_FILE on an unknown class APP\\core\\Application\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Access to constant ROLE_ID_AUTHOR on an unknown class PKP\\security\\Role\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Access to constant STATUS_PUBLISHED on an unknown class APP\\submission\\Submission\.$#'
+			identifier: class.notFound
+			count: 2
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Access to constant SUBMISSION_FILE_DEPENDENT on an unknown class PKP\\submissionFile\\SubmissionFile\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Access to constant SUBMISSION_FILE_PROOF on an unknown class PKP\\submissionFile\\SubmissionFile\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to an undefined method SplFileInfo\:\:getRelativePath\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getByKey\(\) on an unknown class ScieloScrapping\\Command\\Ojs\\GenreDAO\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getContactEmail\(\) on an unknown class APP\\journal\\Journal\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class APP\\issue\\Issue\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class APP\\journal\\Journal\.$#'
+			identifier: class.notFound
+			count: 9
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class APP\\publication\\Publication\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class APP\\submission\\Submission\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class PKP\\galley\\Galley\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class PKP\\submissionFile\\SubmissionFile\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class PKP\\submission\\Genre\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class PKP\\userGroup\\UserGroup\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getSupportedLocales\(\) on an unknown class APP\\journal\\Journal\.$#'
+			identifier: class.notFound
+			count: 4
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getYear\(\) on an unknown class APP\\issue\\Issue\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to method getvolume\(\) on an unknown class APP\\issue\\Issue\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method author\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 2
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method category\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 4
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method doi\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method galley\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 5
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method get\(\) on an unknown class APP\\core\\Services\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method getDAO\(\) on an unknown class PKP\\db\\DAORegistry\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method getSubmissionSearchIndex\(\) on an unknown class APP\\core\\Application\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method issue\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method publication\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method section\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method submission\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 4
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method submissionFile\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 4
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method table\(\) on an unknown class Illuminate\\Support\\Facades\\DB\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to static method userGroup\(\) on an unknown class APP\\facades\\Repo\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Constant WORKFLOW_STAGE_ID_PRODUCTION not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^If condition is always true\.$#'
+			identifier: if.alwaysTrue
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Iterating over an object of an unknown class ScieloScrapping\\Service\\aray\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:getAuthorGroup\(\) has invalid return type PKP\\userGroup\\UserGroup\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:getDefaultSupplementaryGenre\(\) has invalid return type PKP\\submission\\Genre\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:getIssueFromDb\(\) has invalid return type APP\\issue\\Issue\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:getJournal\(\) has invalid return type APP\\journal\\Journal\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertSubmissionAndPublication\(\) has invalid return type APP\\publication\\Publication\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertSubmissionAndPublication\(\) has invalid return type APP\\submission\\Submission\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertSubmissionFile\(\) has invalid return type PKP\\submissionFile\\SubmissionFile\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Negated boolean expression is always false\.$#'
+			identifier: booleanNot.alwaysFalse
+			count: 4
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^PHPDoc tag @var contains unknown class APP\\journal\\JournalDAO\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^PHPDoc tag @var contains unknown class ScieloScrapping\\Command\\Ojs\\GenreDAO\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \#1 \$value of function count expects array\|Countable, ScieloScrapping\\Service\\aray given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$articleGalley of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertSubmissionAttachments\(\) has invalid type PKP\\galley\\Galley\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$galley of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertSubmissionFile\(\) has invalid type PKP\\galley\\Galley\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$publication of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:assignPublicationToCategory\(\) has invalid type APP\\publication\\Publication\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$publication of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:attachFiles\(\) has invalid type APP\\publication\\Publication\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$publication of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertAuthor\(\) has invalid type APP\\publication\\Publication\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$submission of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:attachFiles\(\) has invalid type APP\\submission\\Submission\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$submission of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertFile\(\) has invalid type APP\\submission\\Submission\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$submission of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertSubmissionAttachments\(\) has invalid type APP\\submission\\Submission\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$submission of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertSubmissionFile\(\) has invalid type APP\\submission\\Submission\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Parameter \$submissionFile of method ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:insertSubmissionAttachments\(\) has invalid type PKP\\submissionFile\\SubmissionFile\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$authorGroup has unknown class PKP\\userGroup\\UserGroup as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$category has unknown class APP\\category\\Category as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$genre \(PKP\\submission\\Genre\) does not accept null\.$#'
+			identifier: assign.propertyType
+			count: 2
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$genre has unknown class PKP\\submission\\Genre as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$grid \(stdClass\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$grid \(stdClass\) does not accept string\|false\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$journal has unknown class APP\\journal\\Journal as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$journal is never written, only read\.$#'
+			identifier: property.onlyRead
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Property ScieloScrapping\\Command\\Ojs\\ImportCommand\:\:\$section has unknown class APP\\section\\Section as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Unreachable statement \- code above always terminates\.$#'
+			identifier: deadCode.unreachable
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Variable \$fileName might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: src/Command/Ojs/ImportCommand.php
+
+		-
+			message: '#^Call to an undefined method Symfony\\Component\\Console\\Helper\\HelperInterface\:\:ask\(\)\.$#'
+			identifier: method.notFound
+			count: 3
+			path: src/Command/Ojs/SetupOjsCommand.php
+
+		-
+			message: '#^Call to an undefined method ScieloScrapping\\Parser\\Article\:\:setDoi\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Call to an undefined method ScieloScrapping\\Parser\\Article\:\:setIssueName\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Call to an undefined method ScieloScrapping\\Parser\\Article\:\:setResume\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Method ScieloScrapping\\Parser\\Article\:\:formatHtml\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Method ScieloScrapping\\Service\\ArticleService\:\:setKeywords\(\) invoked with 2 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Method ScieloScrapping\\Service\\ArticleService\:\:setTitle\(\) invoked with 2 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Negated boolean expression is always false\.$#'
+			identifier: booleanNot.alwaysFalse
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Parameter \#1 \$id of method ScieloScrapping\\Service\\ArticleService\:\:setId\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Parameter \#1 \$title of method ScieloScrapping\\Service\\ArticleService\:\:setTitle\(\) expects array, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Parameter \#1 \$year of method ScieloScrapping\\Service\\ArticleService\:\:setYear\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Parser/Article.php
+
+		-
+			message: '#^Call to an undefined method ScieloScrapping\\Parser\\Article\:\:setIssueName\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/ScieloClient.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$filename$#'
+			identifier: parameter.notFound
+			count: 1
+			path: src/ScieloClient.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(\[Crawler,Crawler\]\)\: Unexpected token "\[", expected type at offset 199 on line 9$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/ScieloClient.php
+
+		-
+			message: '#^Parameter \#1 \$id of method ScieloScrapping\\Service\\ArticleService\:\:setId\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/ScieloClient.php
+
+		-
+			message: '#^Parameter \#1 \$year of method ScieloScrapping\\Service\\ArticleService\:\:setYear\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/ScieloClient.php
+
+		-
+			message: '#^Property ScieloScrapping\\ScieloClient\:\:\$lang is unused\.$#'
+			identifier: property.unused
+			count: 1
+			path: src/ScieloClient.php
+
+		-
+			message: '#^Offset ''action'' on array\{0\: non\-falsy\-string, action\: ''get''\|''set'', 1\: ''get''\|''set'', property\: string, 2\: string\} in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.offset
+			count: 1
+			path: src/Service/ArticleService.php
+
+		-
+			message: '#^PHPDoc tag @method for method ScieloScrapping\\Service\\ArticleService\:\:getKeywords\(\) return type contains unknown class ScieloScrapping\\Service\\aray\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/Service/ArticleService.php
+
+		-
+			message: '#^PHPDoc tag @method has invalid value \(void setDoi\(string @doi\)\)\: Unexpected token "@doi", expected variable at offset 88 on line 4$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/Service/ArticleService.php
+
+		-
+			message: '#^PHPDoc tag @method has invalid value \(void setIssueName\(string @issueName\)\)\: Unexpected token "@issueName", expected variable at offset 289 on line 10$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/Service/ArticleService.php
+
+		-
+			message: '#^PHPDoc tag @method has invalid value \(void setResume\(array \)\)\: Unexpected token "\)", expected variable at offset 667 on line 20$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/Service/ArticleService.php
