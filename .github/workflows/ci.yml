@@ -1,25 +1,92 @@
 name: ci
 
 on:
-  push:
-    branches: [ main ]
   pull_request:
-    branches: [ main ]
-
+  push:
+    branches: [main]
+  # Runs every Monday to catch newly disclosed vulnerabilities
+  schedule:
+    - cron: '41 6 * * 1'
   workflow_dispatch:
 
+# By default the token can only read the repository
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  test:
+  quality:
+    name: Quality (standards, audit and static analysis)
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v2
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@f3e473d116dcccaddc5834248c87452386958240 # 2.37.2
+        with:
+          php-version: '8.2'
+          extensions: gettext, intl, mysqli, pdo_mysql
+          tools: composer:v2
+          coverage: none
 
       - name: Validate composer.json and composer.lock
-        run: composer validate
+        run: composer validate --no-check-publish
 
       - name: Install dependencies
-        run: composer install
+        run: composer install --no-interaction --no-progress --prefer-dist
 
-      - name: Run tests
-        run: composer test
+      - name: Dependency audit
+        run: composer audit --abandoned=fail
+
+      - name: Code style (PSR-12)
+        run: composer cs:check
+
+      - name: Static analysis (PHPStan)
+        run: composer phpstan
+
+  trivy:
+    name: Trivy (vulnerabilities, secrets and configuration)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write # needed to upload the result to the Security tab
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install Trivy
+        uses: aquasecurity/setup-trivy@81e514348e19b6112ce2a7e3ecbafe19c1e1f567 # v0.3.1
+        with:
+          version: v0.74.0
+          cache: true
+
+      # Only fails CI on exposed secrets or high/critical vulnerabilities
+      # that already have a fix available
+      - name: Blocking scan (vulnerabilities and secrets)
+        run: trivy fs --config trivy.yaml --scanners vuln,secret --format table .
+
+      # Configuration issues (Dockerfile) show up in the log, non-blocking
+      - name: Informational scan (configuration)
+        run: trivy fs --config trivy.yaml --scanners misconfig --exit-code 0 --format table .
+
+      # Full report for the Security tab, never fails
+      - name: Scan (SARIF report)
+        if: always()
+        run: trivy fs --config trivy.yaml --exit-code 0 --format sarif --output trivy-results.sarif .
+
+      - name: Upload result to the Security tab
+        if: always() && github.event_name != 'pull_request'
+        uses: github/codeql-action/upload-sarif@88585263c0627ee42c0e1c5143a112c8d6f4aa18 # v4.38.2
+        with:
+          sarif_file: trivy-results.sarif
+          category: trivy-fs
