@@ -295,15 +295,16 @@ class ImportCommand extends Command
         return $submissionFile;
     }
 
-    private function insertFile(Submission $submission, string $fileName):array{
+    private function insertFile(Submission $submission, string $fileName): array
+    {
         $extension = pathinfo($fileName, PATHINFO_EXTENSION);
         $journal = $this->getJournal();
         $submissionDir = Repo::submissionFile()->getSubmissionDir($journal->getId(), $submission->getId());
         $filePath = $submissionDir . '/' . uniqid() . '.' . $extension;
-		$fileId = Services::get('file')->add(
-			$fileName,
-			$filePath
-		);
+        $fileId = Services::get('file')->add(
+            $fileName,
+            $filePath
+        );
         return [
             'fileId' => $fileId,
             'extension' => $extension,
@@ -337,7 +338,8 @@ class ImportCommand extends Command
         }
     }
 
-    private function replaceFileIdOnAttachment($submissionFile, string $filePath, string $fileName, int $fileId): void {
+    private function replaceFileIdOnAttachment($submissionFile, string $filePath, string $fileName, int $fileId): void
+    {
         $content = file_get_contents($filePath);
         $content = str_replace(
             $fileName,
@@ -629,38 +631,38 @@ class ImportCommand extends Command
 
         foreach ($grid as $year => $volumes) {
         //    if($year < 2022){
-                foreach ($volumes as $volume => $issues) {
-                    foreach ($issues as $issueName => $attr) {
-                        if (isset($attr['issueId'])) {
-                            $this->progressBar->advance();
-                            continue;
-                        }
-                        $issuesFromDatabase = $this->getIssueFromDb($journal->getId(), $volume, $year, $attr['text']);
-                        if (count($issuesFromDatabase)) {
-                            $issue = $issuesFromDatabase[0];
-                            $this->setGridAttribute($issue->getYear(), $issue->getvolume(), $issueName, 'issueId', $issue->getId());
-                            $this->progressBar->advance();
-                            continue;
-                        }
-                        // Insert issue
-                        $issue = Repo::issue()->newDataObject();
-                        $issue->setJournalId($journal->getId());
-                        $issue->setVolume($volume);
-                        $issue->setShowVolume(1);
-                        $issue->setNumber($attr['text']);
-                        $issue->setShowNumber(1);
-                        $issue->setYear($year);
-                        $issue->setShowYear(1);
-                        foreach ($langs as $lang) {
-                            $issue->setTitle($attr['text'], $lang);
-                        }
-                        $issue->setShowTitle(1);
-                        $issue->setPublished(1);
-                        $issueId = Repo::issue()->add($issue);
-                        $this->setGridAttribute($year, $volume, $issueName, 'issueId', $issueId);
+            foreach ($volumes as $volume => $issues) {
+                foreach ($issues as $issueName => $attr) {
+                    if (isset($attr['issueId'])) {
                         $this->progressBar->advance();
+                        continue;
                     }
+                    $issuesFromDatabase = $this->getIssueFromDb($journal->getId(), $volume, $year, $attr['text']);
+                    if (count($issuesFromDatabase)) {
+                        $issue = $issuesFromDatabase[0];
+                        $this->setGridAttribute($issue->getYear(), $issue->getvolume(), $issueName, 'issueId', $issue->getId());
+                        $this->progressBar->advance();
+                        continue;
+                    }
+                    // Insert issue
+                    $issue = Repo::issue()->newDataObject();
+                    $issue->setJournalId($journal->getId());
+                    $issue->setVolume($volume);
+                    $issue->setShowVolume(1);
+                    $issue->setNumber($attr['text']);
+                    $issue->setShowNumber(1);
+                    $issue->setYear($year);
+                    $issue->setShowYear(1);
+                    foreach ($langs as $lang) {
+                        $issue->setTitle($attr['text'], $lang);
+                    }
+                    $issue->setShowTitle(1);
+                    $issue->setPublished(1);
+                    $issueId = Repo::issue()->add($issue);
+                    $this->setGridAttribute($year, $volume, $issueName, 'issueId', $issueId);
+                    $this->progressBar->advance();
                 }
+            }
         //    }
         }
         $this->saveGrid();
@@ -851,7 +853,8 @@ class ImportCommand extends Command
         return $this->identifyPrimaryLanguageWIthManyLang($article);
     }
 
-    private function identifyPrimaryLanguageWIthOneLang($article) {
+    private function identifyPrimaryLanguageWIthOneLang($article)
+    {
         $formats = $article->getFormats();
         if (isset($formats['text'])) {
             if (count($formats['text']) === 1) {
@@ -875,7 +878,8 @@ class ImportCommand extends Command
         }
     }
 
-    private function identifyPrimaryLanguageWIthManyLang($article) {
+    private function identifyPrimaryLanguageWIthManyLang($article)
+    {
         $formats = $article->getFormats();
         if (isset($formats['text'])) {
             if (count($formats['text'])) {
